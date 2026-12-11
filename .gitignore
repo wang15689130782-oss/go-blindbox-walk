@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+.idea
+.DS_Store
+build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/app/build
+/build
+/report_figures
+*.log
+# local diagnostics and notes (contain secrets / API responses)
+diag*.ps1
+geo_console.txt
+macau.json
+resp.json
+NOTES.md
+Requirement.txt
